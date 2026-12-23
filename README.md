@@ -1,12 +1,12 @@
 # kantoor-formulieren
 
-Tool waarmee een adviseur één keer zijn kantoorgegevens invult en daarna 13 formulieren voor Onderhoud en nazorg (Financieel Rust) ingevuld en opgemaakt krijgt, gepubliceerd via GitHub Pages.
+Tool waarmee een adviseur één keer zijn kantoorgegevens invult en daarna 19 kantoordocumenten (Onderhoud en nazorg, abonnementen, algemene voorwaarden) ingevuld en opgemaakt krijgt, gepubliceerd via GitHub Pages.
 
 Live: https://jeroen-o.github.io/kantoor-formulieren/
 
 ## Wat de tool doet
 
-- **Gegevens:** kantoor (naam, adres, contact, KvK-, AFM- en Kifid-nummer, logo, accentkleur, adviseur, SEPA-incassant-ID, link Vergelijkingskaart), klant, opdracht en abonnement/incasso.
+- **Gegevens:** kantoor (naam, adres, contact, KvK-, AFM- en Kifid-nummer, logo, accentkleur, adviseur, SEPA-incassant-ID, link Vergelijkingskaart), klant, opdracht, abonnementen/incasso en uitbesteding.
 - **Formulieren:** worden direct ingevuld, met logo en kantoorgegevens in de kop en KvK/AFM/Kifid in de voettekst. Lege velden worden in de afdruk een invullijn, zodat ook blanco formulieren mogelijk zijn.
 - **Uitvoer:** Print/PDF en Word-download, per formulier of voor een selectie.
 - **Kantoorprofiel:** op te slaan en te laden als JSON-bestand.
@@ -26,6 +26,12 @@ Live: https://jeroen-o.github.io/kantoor-formulieren/
 10. Privacystatement
 11. Cookiebeleid
 12. Machtigingsformulier automatische incasso
+13. Algemene voorwaarden
+14. Toelichting algemene voorwaarden (intern, standaard niet in de selectie)
+15. Abonnement Belasting Rust
+16. Abonnement Digitale Kluis – klantportaal
+17. Modelovereenkomst uitbesteding van dienstverlening
+18. Vergelijkingskaarten AFM (het deel voor het kantoor komt niet in de afdruk)
 
 ## Structuur
 
@@ -47,7 +53,10 @@ Na een push naar main staat de nieuwe versie binnen enkele minuten live.
 
 - **Nummers worden niet geverifieerd.** KvK-, AFM- en Kifid-nummer worden alleen op vorm gecontroleerd, niet tegen het AFM-register of Kifid.
 - **Btw.** De abonnementen noemen de vergoeding "vrijgesteld van btw"; voor nazorg of beheer zonder bemiddeling is dat niet vanzelfsprekend. Laat dit fiscaal toetsen.
-- **Algemene voorwaarden.** De opdrachtbevestiging en de abonnementen verwijzen ernaar, maar ze zitten niet in deze set.
+- **Algemene voorwaarden (13).** Standaardmodel; lees de toelichting (14) en laat ze juridisch toetsen voordat ze van toepassing worden verklaard.
+- **Uitbestedingsovereenkomst (17).** Het model stelt dat de vergoeding van de geldverstrekker niet onder het provisieverbod valt (met verwijzing naar artikel 4:21 Wft). Laat de constructie en de wetsverwijzing vooraf juridisch controleren.
+- **Belasting Rust (15) en Digitale Kluis (16).** De overeenkomsten vermelden niet of de maandprijs inclusief btw is; leg de btw-behandeling vast.
+- **Vergelijkingskaarten (18).** Dit is een toelichting en vervangt de vergelijkingskaart zelf niet.
 - **Privacy en cookies.** De modelteksten moeten kloppen met wat het kantoor en de website feitelijk doen.
 
 ## Privacy
