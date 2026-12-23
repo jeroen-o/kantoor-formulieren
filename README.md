@@ -1,6 +1,6 @@
 # kantoor-formulieren
 
-Tool waarmee een adviseur één keer zijn kantoorgegevens invult en daarna 19 kantoordocumenten (Onderhoud en nazorg, abonnementen, algemene voorwaarden) ingevuld en opgemaakt krijgt, gepubliceerd via GitHub Pages.
+Tool waarmee een adviseur één keer zijn kantoorgegevens invult en daarna 20 kantoordocumenten (Onderhoud en nazorg, abonnementen, algemene voorwaarden) ingevuld en opgemaakt krijgt, gepubliceerd via GitHub Pages.
 
 Live: https://jeroen-o.github.io/kantoor-formulieren/
 
@@ -32,6 +32,7 @@ Live: https://jeroen-o.github.io/kantoor-formulieren/
 16. Abonnement Digitale Kluis – klantportaal
 17. Modelovereenkomst uitbesteding van dienstverlening
 18. Vergelijkingskaarten AFM (het deel voor het kantoor komt niet in de afdruk)
+19. Procesbeschrijving beheerst beloningsbeleid (intern, standaard niet in de selectie)
 
 ## Structuur
 
@@ -56,6 +57,7 @@ Na een push naar main staat de nieuwe versie binnen enkele minuten live.
 - **Algemene voorwaarden (13).** Standaardmodel; lees de toelichting (14) en laat ze juridisch toetsen voordat ze van toepassing worden verklaard.
 - **Uitbestedingsovereenkomst (17).** Het model stelt dat de vergoeding van de geldverstrekker niet onder het provisieverbod valt (met verwijzing naar artikel 4:21 Wft). Laat de constructie en de wetsverwijzing vooraf juridisch controleren.
 - **Belasting Rust (15) en Digitale Kluis (16).** De overeenkomsten vermelden niet of de maandprijs inclusief btw is; leg de btw-behandeling vast.
+- **Beheerst beloningsbeleid (19).** Ingevuld voorbeeld van een ander kantoor: de lijst met diensten en de beloningscomponenten moeten kloppen met de eigen AFM-vergunning en praktijk. Het model spreekt zichzelf tegen over variabele beloning.
 - **Vergelijkingskaarten (18).** Dit is een toelichting en vervangt de vergelijkingskaart zelf niet.
 - **Privacy en cookies.** De modelteksten moeten kloppen met wat het kantoor en de website feitelijk doen.
 
