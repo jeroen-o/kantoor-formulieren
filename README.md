@@ -14,25 +14,40 @@ Live: https://jeroen-o.github.io/kantoor-formulieren/
 ## Formulieren
 
 0. Inhoudsopgave
-1. Opdracht tot oriëntatiegesprek
-2. Overeenkomst tot dienstverlening advies en bemiddeling hypotheek
-3. Informatie over wettelijke nazorg
-4. Onze vraag aan u per dienstverlening
-5. Beknopt overzicht diensten Onderhoud en Nazorg
-6. Abonnement Financieel Rust Basis
-7. Abonnement Financieel Rust Plus
-8. Abonnement Financieel Rust Pro
-9. Disclaimer
-10. Privacystatement
-11. Cookiebeleid
-12. Machtigingsformulier automatische incasso
-13. Algemene voorwaarden
-14. Toelichting algemene voorwaarden (intern, standaard niet in de selectie)
-15. Abonnement Belasting Rust
-16. Abonnement Digitale Kluis – klantportaal
-17. Modelovereenkomst uitbesteding van dienstverlening
-18. Vergelijkingskaarten AFM (het deel voor het kantoor komt niet in de afdruk)
-19. Procesbeschrijving beheerst beloningsbeleid (intern, standaard niet in de selectie)
+
+**Oriëntatie en opdracht**
+
+1. Vergelijkingskaarten AFM (het deel voor het kantoor komt niet in de afdruk)
+2. Opdracht tot oriëntatiegesprek
+3. Overeenkomst tot dienstverlening advies en bemiddeling hypotheek
+4. Algemene voorwaarden
+
+**Onderhoud en nazorg**
+
+5. Informatie over wettelijke nazorg
+6. Beknopt overzicht diensten Onderhoud en Nazorg
+7. Onze vraag aan u per dienstverlening
+
+**Abonnementen en incasso**
+
+8. Abonnement Financieel Rust Basis
+9. Abonnement Financieel Rust Plus
+10. Abonnement Financieel Rust Pro
+11. Abonnement Belasting Rust
+12. Abonnement Digitale Kluis – klantportaal
+13. Machtigingsformulier automatische incasso
+
+**Website**
+
+14. Disclaimer
+15. Privacystatement
+16. Cookiebeleid
+
+**Voor het kantoor**
+
+17. Toelichting algemene voorwaarden (intern, standaard niet in de selectie)
+18. Procesbeschrijving beheerst beloningsbeleid (intern, standaard niet in de selectie)
+19. Modelovereenkomst uitbesteding van dienstverlening
 
 ## Structuur
 
@@ -54,11 +69,11 @@ Na een push naar main staat de nieuwe versie binnen enkele minuten live.
 
 - **Nummers worden niet geverifieerd.** KvK-, AFM- en Kifid-nummer worden alleen op vorm gecontroleerd, niet tegen het AFM-register of Kifid.
 - **Btw.** De abonnementen noemen de vergoeding "vrijgesteld van btw"; voor nazorg of beheer zonder bemiddeling is dat niet vanzelfsprekend. Laat dit fiscaal toetsen.
-- **Algemene voorwaarden (13).** Standaardmodel; lees de toelichting (14) en laat ze juridisch toetsen voordat ze van toepassing worden verklaard.
-- **Uitbestedingsovereenkomst (17).** Het model stelt dat de vergoeding van de geldverstrekker niet onder het provisieverbod valt (met verwijzing naar artikel 4:21 Wft). Laat de constructie en de wetsverwijzing vooraf juridisch controleren.
-- **Belasting Rust (15) en Digitale Kluis (16).** De overeenkomsten vermelden niet of de maandprijs inclusief btw is; leg de btw-behandeling vast.
-- **Beheerst beloningsbeleid (19).** Ingevuld voorbeeld van een ander kantoor: de lijst met diensten en de beloningscomponenten moeten kloppen met de eigen AFM-vergunning en praktijk. Het model spreekt zichzelf tegen over variabele beloning.
-- **Vergelijkingskaarten (18).** Dit is een toelichting en vervangt de vergelijkingskaart zelf niet.
+- **Algemene voorwaarden (4).** Standaardmodel; lees de toelichting (17) en laat ze juridisch toetsen voordat ze van toepassing worden verklaard.
+- **Uitbestedingsovereenkomst (19).** Het model stelt dat de vergoeding van de geldverstrekker niet onder het provisieverbod valt (met verwijzing naar artikel 4:21 Wft). Laat de constructie en de wetsverwijzing vooraf juridisch controleren.
+- **Belasting Rust (11) en Digitale Kluis (12).** De overeenkomsten vermelden niet of de maandprijs inclusief btw is; leg de btw-behandeling vast.
+- **Beheerst beloningsbeleid (18).** Ingevuld voorbeeld van een ander kantoor: de lijst met diensten en de beloningscomponenten moeten kloppen met de eigen AFM-vergunning en praktijk. Het model spreekt zichzelf tegen over variabele beloning.
+- **Vergelijkingskaarten (1).** Dit is een toelichting en vervangt de vergelijkingskaart zelf niet.
 - **Privacy en cookies.** De modelteksten moeten kloppen met wat het kantoor en de website feitelijk doen.
 
 ## Privacy
